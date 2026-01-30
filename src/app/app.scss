@@ -1,0 +1,19 @@
+.hero {
+  height: 60vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1601758228041-f3b2795255f1');
+  background-size: cover;
+  background-position: center;
+}
+
+.card {
+  border-radius: 15px;
+}
+.button-primary {
+  background-color: #ff6f61;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
